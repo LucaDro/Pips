@@ -1,6 +1,6 @@
-CenterContainer
-VBoxContainer
 Sprite2D
 TextureRect
+CenterContainer
+VBoxContainer
 GridContainer
 PanelContainer

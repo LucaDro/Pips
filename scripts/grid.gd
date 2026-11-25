@@ -1,6 +1,6 @@
 extends GridContainer
 
-const SLOT_SIZE = 16
+const SLOT_SIZE = 32
 @export var slot_texture: PackedScene
 @export var empty_slot_texture: PackedScene
 @export var dimensions: Vector2i
@@ -11,8 +11,9 @@ func _ready() -> void:
 	create_grid()
 	init_grid_data()
 
-func get_index_from_coords(pos: Vector2i) -> int:
-	return pos.x + pos.y * columns
+func get_item_from_coords(pos:Vector2i) -> Node:
+	var index = pos.x + pos.y * columns
+	return grid_data[index]
 
 func create_grid() -> void:
 	self.columns = dimensions.x

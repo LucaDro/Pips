@@ -1,3 +1,7 @@
 res://scenes/main.tscn
+res://scripts/game.gd
+res://scenes/test_object.tscn
+res://scripts/test_object.gd
 res://scripts/domino_slots.gd
+res://scripts/domino.gd
 res://scripts/grid.gd

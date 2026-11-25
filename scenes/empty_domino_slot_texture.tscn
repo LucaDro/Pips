@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://wpjr7q78nflw"]
+
+[ext_resource type="Texture2D" uid="uid://dvlkc05534t0b" path="res://assets/empty_domino_slot.png" id="1_cql3p"]
+
+[node name="EmptyDominoSlotTexture" type="TextureRect" unique_id=594705948]
+texture = ExtResource("1_cql3p")
