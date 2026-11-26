@@ -10,11 +10,7 @@ var anchor_point: Vector2:
 	get():
 		return global_position - size / 2
 
-func _ready() -> void:
-	if data:
-		texture = data.texture
-
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if is_picked:
 		global_position = get_global_mouse_position()
 
@@ -38,6 +34,6 @@ func _input(event: InputEvent) -> void:
 				do_rotation()
 
 func do_rotation() -> void:
-	data.is_rotated = (data.is_rotated + 1) % 4
+	data.rotation = (data.rotation + 1) % 4
 	var tween = create_tween()
-	tween.tween_property(self, "rotation_degrees", 90*data.is_rotated, 0.3)
+	tween.tween_property(self, "rotation_degrees", 90*data.rotation, 0.3)
